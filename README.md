@@ -1,7 +1,7 @@
 # 🛡️ Human-in-the-Loop AI Agent Approval Dashboard (LangGraph & Streamlit)
 
-> **Họ và tên:** Nguyễn Việt Anh  
-> **Mã học viên:** 2A202601144  
+> **Họ và tên:** Nguyễn Bùi Anh Tuấn  
+> **Mã học viên:** 2A202601208  
 
 Dự án xây dựng quy trình kiểm duyệt có sự tham gia của con người (**Human-in-the-Loop**) cho AI Agent sử dụng **LangGraph** và giao diện **Streamlit Dashboard**.
 
@@ -27,7 +27,7 @@ pip install -r requirements.txt
 
 ## 🔄 2. Cách chạy LangGraph Workflow
 
-LangGraph workflow được định nghĩa trong file [`graph.py`](file:///d:/AITHUCCHIEN/LAB-ThucHanh/DAY27-2A202601144-NguyenVietAnh/graph.py). 
+LangGraph workflow được định nghĩa trong file [`graph.py`](./graph.py). 
 
 Để kiểm tra trực tiếp khởi tạo và thực thi workflow qua terminal:
 

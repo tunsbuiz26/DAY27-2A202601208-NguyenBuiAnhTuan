@@ -1,7 +1,7 @@
 # Reflection Questions - Trao đổi & Phân tích Kiến trúc Human-in-the-Loop
 
-> **Họ và tên:** Nguyễn Việt Anh  
-> **Mã học viên:** 2A202601144  
+> **Họ và tên:** Nguyễn Bùi Anh Tuấn  
+> **Mã học viên:** 2A202601208  
 
 ---
 
